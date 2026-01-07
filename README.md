@@ -44,7 +44,7 @@ flask-redis-compose/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/YOUR-USERNAME/flask-redis-compose.git
+git clone https://github.com/Farhan-Mendhro/flask-redis-compose.git
 cd flask-redis-compose
 ```
 
